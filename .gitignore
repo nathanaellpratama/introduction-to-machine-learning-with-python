@@ -1,0 +1,7 @@
+data/aclImdb/
+data/*.tar.gz
+cache/
+tmp*
+*.dot
+.ipynb_checkpoints/
+__pycache__/
